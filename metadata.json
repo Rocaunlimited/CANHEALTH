@@ -1,0 +1,6 @@
+{
+  "name": "CANHEALTH",
+  "description": "Upload transaction spreadsheets to analyze anomalous spending, cross-reference historical benchmarks, run Scotiabank protocols, check Stripe / Worldpay simulations, and get Gemini fraud analysis with remediation tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
